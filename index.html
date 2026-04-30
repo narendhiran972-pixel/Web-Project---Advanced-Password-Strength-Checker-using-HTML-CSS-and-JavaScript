@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>💰 Smart Expense Tracker</h1>
+<p>Track your daily spending easily</p>
+</header>
+
+<div class="dashboard">
+
+<div class="add-expense">
+
+<h2>Add Expense</h2>
+
+<input type="text" id="expenseName" placeholder="Enter expense name">
+
+<input type="number" id="expenseAmount" placeholder="Enter amount">
+
+<button onclick="addExpense()">Add Expense</button>
+
+<p id="error"></p>
+
+</div>
+
+
+<div class="expense-list">
+
+<h2>Expense List</h2>
+
+<ul id="list"></ul>
+
+<div class="total-box">
+
+<h3>Total Expense</h3>
+
+<p>₹ <span id="total">0</span></p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
